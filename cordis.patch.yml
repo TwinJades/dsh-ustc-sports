@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-ustc-sports
+      name: dsh-ustc-sports
+    - id: dsh-ustc-sports-mcp
+      name: dsh-ustc-sports/mcp-host
